@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id="inputbox1">
+    <input type="number" id="inputbox2">
+    <br>
+    <br>
+    <br>
+
+    <button onclick="multiplication()" style="color: blue;">
+        multiplication
+    </button>
+    <button onclick="subtraction()">
+        subtraction
+    </button>
+    <button onclick="division()">
+        division
+    </button>
+    <button onclick="addition()">
+        addition
+    </button>
+    <p id="result">
+    </p>
+    <script>
+        function addition() {
+            value1 = document.getElementById("inputbox1").value
+            value2 = document.getElementById("inputbox2").value
+            document.getElementById("result").innerHTML = parseInt(value1) + parseInt(value2)
+        }
+        function multiplication() {
+            value1 = document.getElementById("inputbox1").value
+            value2 = document.getElementById("inputbox2").value
+            document.getElementById("result").innerHTML = parseInt(value1) * parseInt(value2)
+        }
+        function subtraction() {
+            value1 = document.getElementById("inputbox1").value
+            value2 = document.getElementById("inputbox2").value
+            document.getElementById("result").innerHTML = parseInt(value1) - parseInt(value2)
+        }
+        function division() {
+            value1 = document.getElementById("inputbox1").value
+            value2 = document.getElementById("inputbox2").value
+            document.getElementById("result").innerHTML = parseInt(value1) / parseInt(value2)
+        }
+    </script>
+</body>
+</html>
